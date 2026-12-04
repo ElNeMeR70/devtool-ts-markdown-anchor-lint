@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-markdown-anchor-lint",
+  "version": "1.0.0",
+  "description": "Markdown Broken Anchor & Relative Link Checker",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-markdown-anchor-lint": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-markdown-anchor-lint"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
